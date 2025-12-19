@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: whitesmoke;
+    font-size: 24px;
+    list-style: none;
+}
+
+main {
+    margin: 16px;
+    padding: 8px;
+}
+
+.fields {
+    padding: 8px;
+    margin: 8px;
+}
+
+.tab {
+    display: flex;
+    flex-direction: column;
+    margin: 8px;
+}
+
+.search-bar {
+    display: flex;
+    max-width: 400px;
+    border: 2px solid black;
+    overflow: hidden;
+    background-color: white;
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    outline: none;
+    background-color: transparent;
+}
+
+button {
+    padding: 8px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+.total-price {
+    padding: 8px;
+}
+
+#product-list {
+    margin-top: 20px;
+}
+
+#product-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: white;
+}
+
+.total-price {
+    margin-top: 20px;
+    font-weight: bold;
+    border-top: 3px solid black;
+}
+
+#product-list button {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 14px;
+    margin: 0;
+}
+
+button:hover {
+    scale: 1.1;
+    transition: 0.3s ease;
+}
+
+.fade-out {
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
